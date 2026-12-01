@@ -1,0 +1,7 @@
+{
+  "name": "healthbook-v6",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix frontend"
+  }
+}

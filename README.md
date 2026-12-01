@@ -24,3 +24,5 @@ Team: Md. Al Fahim Belash (251-35-359), Md. Raihanul Islam Jillur (251-35-175), 
 2. Open PowerShell in `healthbook.v6/backend`, run `npm install` then `npm run dev`.
 3. Open a second PowerShell in `healthbook.v6/frontend`, run `npm install` then `npm run dev`.
 4. Open **`http://localhost:5173`**.
+
+To create the production frontend build from the repository root, run `npm run build`.
